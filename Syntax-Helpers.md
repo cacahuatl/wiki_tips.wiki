@@ -12,3 +12,6 @@ public string GiveMeSomething(string x, string y)
 ```
 
 ***
+```c#
+condition ? true : false
+```
