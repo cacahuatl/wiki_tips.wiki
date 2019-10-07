@@ -63,3 +63,8 @@ public class SmtpTests
 
 ## Assertions
 In one test could be more than one Assertion, but it need to test a single behavior of tested method.
+
+
+***
+## Testing Azure Blob Storage using xUnit
+[url](https://hjerpbakk.com/blog/2017/06/30/azure-blob-storage-xunit)
