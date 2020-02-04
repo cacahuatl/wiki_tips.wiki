@@ -15,3 +15,6 @@
 * typ zmiany(WorkItem): opis np. _feat(123): remove AddMember method_
 * typ zmiany(obszar): opis np. _feat(customers): remove AddMember method_
 * typ zmiany: opis np. _feat: remove AddMember method_
+
+# Commends
+* **dir** - struktura folderu
