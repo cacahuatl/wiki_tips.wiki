@@ -17,7 +17,7 @@
 * typ zmiany: opis np. _feat: remove AddMember method_
 
 # Commends
-* **git status** - lista zmienionych plików do commita
+* **git status** - list of changed files
 * **git add file_name.txt** - add file to stage(commit)
 * **git add .** - add all changed/added files to stage(commit)
 * **git commit -a** - commit what you **git add** and what changed since then
