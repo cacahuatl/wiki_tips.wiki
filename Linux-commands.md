@@ -1,6 +1,6 @@
 * **pwd** - Print current working directory
 * **cd ..** - Go back to the parent directory 
-* **cd ~** - Go back to your home directory  
+* **cd \~** - Go back to your home directory  
 * **mkdir new_directory_name** - Create a new directory
 * **ls** - Print a list of files and sub-directories
 * **rm file_name.txt** - Delete a file
