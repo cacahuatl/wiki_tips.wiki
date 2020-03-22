@@ -21,7 +21,7 @@
 * **git add file_name.txt** - add file to stage(commit)
 * **git add .** - add all changed/added files to stage(commit)
 * **git commit -a** - commit what you **git add** and what changed since then
-* **git commit -m "commit message" - commit
+* **git commit -m "commit message"** - commit with message
 * **git push origin master** - send commits to remote repository
 * **git pull** - fetch and merge changes on remote server
 * **git checkout -b <branchname>** - create a new branch and switch
