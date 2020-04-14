@@ -40,3 +40,10 @@ GO
 
 _Login is added to master database, user is added to current one._
 
+Add user from AAD
+```
+CREATE USER [user@email.here] FROM EXTERNAL PROVIDER; -- this may be subject to commenting if the user is already in the database
+GRANT CONNECT TO [user@email.here];
+ALTER ROLE db_datareader ADD MEMBER [user@email.here]; -- db_datareader role or another role if requested
+```
+
