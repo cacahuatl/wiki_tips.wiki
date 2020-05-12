@@ -24,5 +24,15 @@
 * **git commit -m "commit message"** - commit with message
 * **git push origin master** - send commits to remote repository
 * **git pull** - fetch and merge changes on remote server
-* **git checkout -b <branchname>** - create a new branch and switch
+* **git checkout -b branchname** - create a new branch and switch
+* **git checkout  branchname** - switch branch
+
+# SSH
+For create SSH key on machine run in cmd
+`ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+
+Default location for SSH key is **C/Users/your_user_name/.ssh**
+
+Copy data from file with ***.pub** 
  
+Add key on [github](https://github.com/settings/keys) profile
