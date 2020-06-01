@@ -47,3 +47,15 @@ GRANT CONNECT TO [user@email.here];
 ALTER ROLE db_datareader ADD MEMBER [user@email.here]; -- db_datareader role or another role if requested
 ```
 
+select roles with users
+```
+SELECT 
+	roles.[name] as role_name,
+	members.[name] as user_name
+FROM sys.database_role_members 
+    JOIN sys.database_principals roles ON database_role_members.role_principal_id = roles.principal_id
+    JOIN sys.database_principals members ON database_role_members.member_principal_id = members.principal_id
+ORDER BY 
+	roles.[name],
+	members.[name]
+```
