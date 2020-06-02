@@ -47,6 +47,14 @@ GRANT CONNECT TO [user@email.here];
 ALTER ROLE db_datareader ADD MEMBER [user@email.here]; -- db_datareader role or another role if requested
 ```
 
+Grant Access, another way. Worked if something with AAD go wrong
+```
+GRANT SELECT TO [user@demant.com];
+GRANT INSERT TO [user@demant.com];
+GRANT UPDATE TO [user@demant.com];
+GRANT DELETE TO [user@demant.com];
+```
+
 select roles with users
 ```
 SELECT 
