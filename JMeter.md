@@ -30,3 +30,9 @@ Sudden increase of load beyond of maximum capacity
 
 ### Endurance test
 Test on long duration with standard load
+
+## JMeter packages
+- 3 Basic Grapghs
+- Custom Thread Groups
+- Dummy Sampler
+- Throughput Shaping Timer
