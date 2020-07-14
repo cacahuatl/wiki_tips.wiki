@@ -36,4 +36,4 @@ Test on long duration with standard load
 - Custom Thread Groups
 - Dummy Sampler
 - Throughput Shaping Timer
-- Concurrency Thread Group
+- Custom Thread Groups
