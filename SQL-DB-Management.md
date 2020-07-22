@@ -67,3 +67,10 @@ ORDER BY
 	roles.[name],
 	members.[name]
 ```
+
+```
+CREATE LOGIN Mary WITH PASSWORD = '<strong_password>';
+CREATE USER Mary FROM LOGIN Mary;
+ALTER ROLE dbmanager ADD MEMBER Mary;
+ALTER ROLE loginmanager  ADD MEMBER Mary;
+```
