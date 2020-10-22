@@ -2,6 +2,12 @@
 * Extract Data-tier Application – to create DACPAC
 * Export Data-tier Application – to create BACPAC
 
+Gold rule
+Create LOGIN on master
+Create USER on database
+If its MFA it have account with password so login is not needed.
+You can create USER without LOGIN, than for different databases user have different passwords.
+
 ## User
 
 **Get All Users**
@@ -15,9 +21,10 @@ type_desc = 'SQL_USER' AND default_schema_name = 'dbo'`
 
 ### User Access
 ```
+--only master
 CREATE LOGIN [hattoriuser] WITH PASSWORD='Oticon2765!123'
 GO
-
+-- database
 CREATE USER [hattoriuser] FOR LOGIN [hattoriuser];
 GO
 
@@ -42,6 +49,7 @@ _Login is added to master database, user is added to current one._
 
 Add user from AAD
 ```
+-- ALL on targetet database
 CREATE USER [user@email.here] FROM EXTERNAL PROVIDER; -- this may be subject to commenting if the user is already in the database
 GRANT CONNECT TO [user@email.here];
 ALTER ROLE db_datareader ADD MEMBER [user@email.here]; -- db_datareader role or another role if requested
