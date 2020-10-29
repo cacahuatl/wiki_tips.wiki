@@ -1,4 +1,4 @@
-* **explorer.exe .** - open file explorer of current directory
+* **explorer.exe .** - open file explorer of current directory (tested on WSL2)
 * **pwd** - Print current working directory
 * **cd ..** - Go back to the parent directory 
 * **cd \~** - Go back to your home directory  
