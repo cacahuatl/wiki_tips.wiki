@@ -1,3 +1,4 @@
+* **explorer.exe .** - open file explorer of current directory
 * **pwd** - Print current working directory
 * **cd ..** - Go back to the parent directory 
 * **cd \~** - Go back to your home directory  
