@@ -26,6 +26,7 @@
 * **git pull** - fetch and merge changes on remote server
 * **git checkout -b branchname** - create a new branch and switch
 * **git checkout  branchname** - switch branch
+* **git init** - initiate new repository
 
 # SSH
 For create SSH key on machine run in cmd
@@ -36,3 +37,10 @@ Default location for SSH key is **C/Users/your_user_name/.ssh**
 Copy data from file with ***.pub** 
  
 Add key on [github](https://github.com/settings/keys) profile
+
+# Push a non existing repository to DevOps
+To push something to repository you need to have some files to push!
+* in directory with code in cmd write **git init**
+* in cmd **git add .** to add file for first commit
+* in cmd **git commit -m "commit message"**
+* from devops (*Push an existing repository from command line*) copy command and write in cmd first line, then second
