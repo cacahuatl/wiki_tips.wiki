@@ -3,8 +3,8 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 # Testing
-[Shared Context between Tests][sharedcontextbetweentests]
-[Stryker Mutator][stryker]
+* [Shared Context between Tests][sharedcontextbetweentests]
+* [Stryker Mutator][stryker]
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
