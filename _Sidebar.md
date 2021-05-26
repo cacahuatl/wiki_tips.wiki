@@ -5,7 +5,7 @@
 # Testing
 * [Shared Context between Tests][sharedcontextbetweentests]
 * [Stryker Mutator][stryker]
-* [Mocking async methods] [mockasyncmethods]
+* [Mocking async methods][mockasyncmethods]
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
