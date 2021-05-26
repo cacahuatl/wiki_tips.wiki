@@ -5,8 +5,11 @@
 ## Integration and more
 * [Stryker Mutator][stryker]
 * [JMeter][jmeter]
+## Static Code Analizers
+* [Static Code Analysis][staticcodeanalasis]
 
 [sharedcontextbetweentests]: https://github.com/cacahuatl/wiki_tips/wiki/Shared-Context-between-Tests
 [stryker]: https://github.com/cacahuatl/wiki_tips/wiki/Stryker-Mutator
 [mockasyncmethods]: https://github.com/cacahuatl/wiki_tips/wiki/Mocking-async-methods-with-Moq
 [jmeter]: https://github.com/cacahuatl/wiki_tips/wiki/JMeter
+[staticcodeanalasis]: https://github.com/cacahuatl/wiki_tips/wiki/Static-Code-Analysis
