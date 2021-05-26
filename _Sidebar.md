@@ -1,8 +1,9 @@
 # Testing
 ## Unit
 * [Shared Context between Tests][sharedcontextbetweentests]
-* [Stryker Mutator][stryker]
 * [Mocking async methods][mockasyncmethods]
+## Integration and more
+* [Stryker Mutator][stryker]
 * [JMeter][jmeter]
 
 [sharedcontextbetweentests]: https://github.com/cacahuatl/wiki_tips/wiki/Shared-Context-between-Tests
