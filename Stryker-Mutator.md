@@ -1,2 +1,2 @@
-[Stryker Mutator i Testy Mutacyjne w .NET. Szybki start.](https://programista-doswiadczony.pl/stryker-mutator-i-testy-mutacyjne-w-net/)
-[Stryker.NET](https://stryker-mutator.io/docs/stryker-net/Introduction/)
+* [Stryker Mutator i Testy Mutacyjne w .NET. Szybki start.](https://programista-doswiadczony.pl/stryker-mutator-i-testy-mutacyjne-w-net/)
+* [Stryker.NET](https://stryker-mutator.io/docs/stryker-net/Introduction/)
