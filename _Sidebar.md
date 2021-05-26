@@ -8,4 +8,4 @@
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
-[sharedcontextbetweentests]: https://github.com/cacahuatl/wiki_tips/wiki/C%23-Unit-Testing
+[sharedcontextbetweentests]: https://github.com/cacahuatl/wiki_tips/wiki/Shared-Context-between-Tests
