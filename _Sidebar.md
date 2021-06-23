@@ -16,4 +16,5 @@
 [stryker]: https://github.com/cacahuatl/wiki_tips/wiki/Stryker-Mutator
 [mockasyncmethods]: https://github.com/cacahuatl/wiki_tips/wiki/Mocking-async-methods-with-Moq
 [jmeter]: https://github.com/cacahuatl/wiki_tips/wiki/JMeter
+[bicepgeneral]: https://github.com/cacahuatl/wiki_tips/wiki/bicepgeneral
 [staticcodeanalasis]: https://github.com/cacahuatl/wiki_tips/wiki/Static-Code-Analysis
