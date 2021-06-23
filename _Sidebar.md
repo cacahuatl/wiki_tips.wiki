@@ -8,6 +8,10 @@
 ## Static Code Analizers
 * [Static Code Analysis][staticcodeanalasis]
 
+# Azure
+## bicep
+* [general][bicepgeneral]
+
 [sharedcontextbetweentests]: https://github.com/cacahuatl/wiki_tips/wiki/Shared-Context-between-Tests
 [stryker]: https://github.com/cacahuatl/wiki_tips/wiki/Stryker-Mutator
 [mockasyncmethods]: https://github.com/cacahuatl/wiki_tips/wiki/Mocking-async-methods-with-Moq
