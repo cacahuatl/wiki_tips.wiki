@@ -47,3 +47,24 @@ One of the promises of DevOps is to deliver software faster and with higher qual
 * **VSM** value stream map
 * **CI** Continuous integration _We'll automate how we build and test our code. We'll run that every time a team member commits changes to version control._
 * **CD** Continuous delivery _CD is how we test, configure, and deploy from a build to a QA or production environment._
+
+## Usefull tasks
+```
+          - task: CmdLine@2
+            inputs:
+              script: |
+                echo "Structure of work folder of this pipeline:"
+                tree $(Agent.WorkFolder)\1 /f
+                
+                echo "Build.ArtifactStagingDirectory:" 
+                
+                echo "$(Build.ArtifactStagingDirectory)"
+                
+                echo "Build.BinariesDirectory:" 
+                
+                echo "$(Build.BinariesDirectory)"
+                
+                echo "Build.SourcesDirectory:"
+                
+                echo "$(Build.SourcesDirectory)"
+```
